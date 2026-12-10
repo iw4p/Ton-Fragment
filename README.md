@@ -8,6 +8,7 @@
 [![PyPI version](https://img.shields.io/pypi/v/ton-fragment.svg)](https://pypi.org/project/ton-fragment)
 [![Supported Python versions](https://img.shields.io/pypi/pyversions/ton-fragment.svg)](#Installation)
 [![Downloads](https://pepy.tech/badge/ton-fragment)](https://pepy.tech/project/ton-fragment)
+[![Support me on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20my%20work-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/nimaakbarzadeh)
 
 📢 Advertisement & Important Disclaimer
 ⚠️ Disclaimer: I am not the owner, operator, or developer of the 'fragment' or the associated commercial API service below.
